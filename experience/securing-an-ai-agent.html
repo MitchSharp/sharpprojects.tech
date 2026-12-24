@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An AI agent shouldn’t police itself | Sharp Technology Projects</title>
+<meta name="description" content="Setting limits on an AI agent that reads incoming communications and populates forms, and what two security reviews changed.">
+<meta property="og:title" content="An AI agent shouldn’t police itself | Sharp Technology Projects">
+<meta property="og:description" content="Setting limits on an AI agent that reads incoming communications and populates forms, and what two security reviews changed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sharpprojects.tech/experience/securing-an-ai-agent.html">
+<link rel="canonical" href="https://sharpprojects.tech/experience/securing-an-ai-agent.html">
+<link rel="icon" href="../assets/icon.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 42 30" aria-hidden="true"><path d="M2 5C12 5 12 15 23 15H40M2 15C12 15 12 25 23 25H40" fill="none" stroke="#1f4e79" stroke-width="4" stroke-linecap="round"/><path d="M2 25C12 25 12 5 23 5H40" fill="none" stroke="#f2a93b" stroke-width="4" stroke-linecap="round"/></svg>Sharp Technology Projects</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="../index.html#services">Services</a></li>
+    <li><a href="../experience/index.html" aria-current=page>Experience</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li class="cta"><a href="#contact">Contact me</a></li>
+  </ul></nav>
+</div></header>
+<main id="main">
+<article>
+<header class="article-head"><div class="wrap">
+  <p class="kind">AI security</p>
+  <h1>An AI agent shouldn’t police&nbsp;itself</h1>
+  <dl class="facts"><div><dt>Project</dt><dd>Document intake: an AI agent reads incoming communications and populates forms</dd></div><div><dt>My role</dt><dd>Product owner responsible for design and security: <span class="plain">what it can do, what needs approval and what’s blocked</span></dd></div><div><dt>Result</dt><dd>No message goes out without a person’s approval</dd></div></dl>
+</div></header>
+<div class="wrap after">
+<p class="open">Anything an AI agent reads could be trying to give it orders. An email or a web page can carry instructions meant for the AI, not for you.</p>
+<section class="part"><h2>The risk</h2><div><p>Information arrives from outside, and it has to end up in the right fields. The agent reads each communication, populates the form and can click buttons. Early on, many of its limits were written instructions.</p><p>Instructions aren’t a control. An agent can misread them, or be talked out of them. So the limits that matter moved into code the agent has to pass through.</p></div></section>
+<figure class="fig"><h3>Four steps before anything goes out</h3>
+<ol class="steps"><li><b>Prepare</b>The agent drafts the work, then stops.</li><li class="person"><b>Approve</b>A person sees the exact item and says yes.</li><li><b>Check</b>Code confirms nothing has changed since that yes.</li><li><b>Act once</b>The yes covers one action, then it’s used up.</li></ol></figure>
+<section class="part"><h2>What two security reviews changed</h2><div><h3>A broken check now stops the action</h3><p>If the safety check itself failed, the action used to go through. Now it’s blocked.</p><h3>One yes, one action</h3><p>An approval covers one specific item and expires. If that item changes, the approval no longer counts.</p><h3>Less access</h3><p>The agent could run and edit more than it needed. Now it’s limited to named tools, and changes to its own rules are blocked or flagged.</p></div></section><section class="part"><h2>What’s left to people</h2><div><p>Someone has to own the limits. That person decides what the agent can do alone, what needs approval and what it can never do, then has those limits tested.</p><p>No check catches everything, so a person also reads each item before approving it, even with the code in place.</p></div></section><section class="part"><h2>If your teams are building with AI</h2><div><p>Ask three questions about each agent. What can it read? What can it do without asking? What happens when its safety check fails? If nobody can answer the third one, start there.</p></div></section>
+<nav class="next" aria-label="More experience"><div class="others"><a href="../experience/state-cybersecurity.html"><p class="tag">Security program</p><h3>Security work needs a plan too</h3><span class="more">Read the story</span></a><a href="../experience/where-ai-helps.html"><p class="tag">AI automation</p><h3>AI narrows the pile. A person decides.</h3><span class="more">Read the story</span></a></div></nav>
+</div>
+</article>
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Looking for a program or portfolio manager?</h2>
+  <p>I can lead one program or a whole portfolio, working alongside your team. Bring me in directly or through a staffing or consulting firm.</p>
+  <ul class="reach"><li><span>Phone</span><a href="tel:+15309038707">+1 (530) 903-8707</a></li><li><span>Email</span><a href="mailto:mitch@sharpprojects.tech">mitch@sharpprojects.tech</a></li><li><span>LinkedIn</span><a href="https://www.linkedin.com/in/mitchsharp">linkedin.com/in/mitchsharp</a></li></ul>
+  <a class="btn line save" href="../assets/mitchell-sharp.vcf">Save my contact</a>
+</div></section>
+</main>
+<footer class="end"><div class="wrap">Sharp Technology Projects LLC. Working remotely across the US.</div></footer>
+<div class="bar"><a class="btn" href="tel:+15309038707">Call me</a><a class="btn line" href="mailto:mitch@sharpprojects.tech">Email me</a></div>
+</body>
+</html>

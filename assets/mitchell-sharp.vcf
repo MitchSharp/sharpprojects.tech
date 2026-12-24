@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Sharp;Mitchell;;;
+FN:Mitchell Sharp
+ORG:Sharp Technology Projects
+TEL;TYPE=CELL,VOICE:+15309038707
+EMAIL;TYPE=INTERNET,WORK:mitch@sharpprojects.tech
+URL:https://sharpprojects.tech
+item1.URL:https://www.linkedin.com/in/mitchsharp
+item1.X-ABLabel:LinkedIn
+NOTE:Program recovery\, acquisition integration\, security programs and AI automation.
+END:VCARD
