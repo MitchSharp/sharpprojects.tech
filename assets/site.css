@@ -260,3 +260,14 @@ svg { display: block; }
 .three p { margin-top: 6px; font-size: 17px; line-height: 1.5; color: var(--soft); }
 @media (max-width: 860px) { .three { grid-template-columns: 1fr; gap: 18px; } }
 @media (max-width: 620px) { .why { padding: 24px 0 28px; } .why h2 { font-size: 26px; } }
+
+/* photo */
+.face, .portrait { border-radius: 14px; }
+.hero .face { display: block; width: 100%; max-width: 340px; height: auto; justify-self: end; }
+@media (max-width: 860px) {
+  .hero .wrap { grid-template-columns: 1fr 220px; gap: 32px; }
+}
+@media (max-width: 620px) {
+  .hero .wrap { grid-template-columns: 1fr; gap: 16px; }
+  .hero .face { order: -1; width: 132px; justify-self: start; border-radius: 50%; }
+}
