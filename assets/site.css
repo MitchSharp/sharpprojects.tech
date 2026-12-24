@@ -238,3 +238,25 @@ svg { display: block; }
 .list a:focus-visible, .others a:focus-visible { outline: 3px solid var(--amber); outline-offset: 4px; }
 
 .facts .plain { font-weight: 400; }
+
+/* problem, solution, benefit */
+.psb { margin: 18px 0 0; display: grid; gap: 12px; max-width: 36em; }
+.psb div { display: grid; grid-template-columns: 5.5em 1fr; gap: 12px; }
+.psb dt { font-weight: 700; color: var(--blue); }
+.psb dd { margin: 0; color: var(--soft); }
+.psb div:last-child dd { color: var(--ink); font-weight: 700; }
+.hero .lead + .lead { margin-top: 0; }
+@media (max-width: 620px) {
+  .list svg { display: none; }
+  .psb { gap: 10px; margin-top: 12px; }
+  .psb div { grid-template-columns: 1fr; gap: 0; }
+}
+
+/* what's in it for you */
+.why { padding: 8px 0 44px; }
+.why h2 { font-size: 30px; }
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-top: 18px; }
+.three h3 { font-size: 20px; color: var(--blue); }
+.three p { margin-top: 6px; font-size: 17px; line-height: 1.5; color: var(--soft); }
+@media (max-width: 860px) { .three { grid-template-columns: 1fr; gap: 18px; } }
+@media (max-width: 620px) { .why { padding: 24px 0 28px; } .why h2 { font-size: 26px; } }
