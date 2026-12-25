@@ -271,3 +271,5 @@ svg { display: block; }
   .hero .wrap { grid-template-columns: 1fr; gap: 16px; }
   .hero .face { order: -1; width: 132px; justify-self: start; border-radius: 50%; }
 }
+
+.found.flush { margin: 0; }
